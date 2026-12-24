@@ -1,1 +1,365 @@
-<!doctype html><html><head><title>Sessao expirada</title></head><body>Sua sessao expirou. Entre de novo para exportar o relatorio.</body></html>
+﻿data;canal;campanha;situacao;gasto;cliques;conversoes
+2026-09-24;Meta Ads;Reforma de apartamento;Ativada;46;14;3
+2026-09-24;Meta Ads;Banheiro em 15 dias;Ativada;31;10;1
+2026-09-25;Meta Ads;Reforma de apartamento;Ativada;75;15;2
+2026-09-25;Meta Ads;Banheiro em 15 dias;Ativada;50;11;1
+2026-09-26;Meta Ads;Reforma de apartamento;Ativada;55;11;2
+2026-09-26;Meta Ads;Banheiro em 15 dias;Ativada;37;8;1
+2026-09-27;Meta Ads;Reforma de apartamento;Ativada;53;13;1
+2026-09-27;Meta Ads;Banheiro em 15 dias;Ativada;36;9;2
+2026-09-28;Meta Ads;Reforma de apartamento;Ativada;69;15;1
+2026-09-28;Meta Ads;Banheiro em 15 dias;Ativada;47;11;2
+2026-09-29;Meta Ads;Reforma de apartamento;Ativada;64;15;2
+2026-09-29;Meta Ads;Banheiro em 15 dias;Ativada;43;10;1
+2026-09-30;Meta Ads;Reforma de apartamento;Ativada;56;10;2
+2026-09-30;Meta Ads;Banheiro em 15 dias;Ativada;38;8;1
+2026-09-24;Google Ads;Busca · reforma;Ativada;64;9;1
+2026-09-24;Google Ads;Busca · orçamento;Ativada;43;7;0
+2026-09-25;Google Ads;Busca · reforma;Ativada;45;9;1
+2026-09-25;Google Ads;Busca · orçamento;Ativada;30;6;0
+2026-09-26;Google Ads;Busca · reforma;Ativada;56;12;1
+2026-09-26;Google Ads;Busca · orçamento;Ativada;38;9;0
+2026-09-27;Google Ads;Busca · reforma;Ativada;67;9;0
+2026-09-27;Google Ads;Busca · orçamento;Ativada;46;7;0
+2026-09-28;Google Ads;Busca · reforma;Ativada;61;8;0
+2026-09-28;Google Ads;Busca · orçamento;Ativada;41;6;1
+2026-09-29;Google Ads;Busca · reforma;Ativada;60;9;1
+2026-09-29;Google Ads;Busca · orçamento;Ativada;40;7;0
+2026-09-30;Google Ads;Busca · reforma;Ativada;59;10;0
+2026-09-30;Google Ads;Busca · orçamento;Ativada;40;7;0
+2026-10-01;Meta Ads;Reforma de apartamento;Ativada;66;11;2
+2026-10-01;Meta Ads;Banheiro em 15 dias;Ativada;45;8;1
+2026-10-02;Meta Ads;Reforma de apartamento;Ativada;43;10;2
+2026-10-02;Meta Ads;Banheiro em 15 dias;Ativada;30;7;1
+2026-10-03;Meta Ads;Reforma de apartamento;Ativada;50;15;2
+2026-10-03;Meta Ads;Banheiro em 15 dias;Ativada;34;11;1
+2026-10-04;Meta Ads;Reforma de apartamento;Ativada;58;10;1
+2026-10-04;Meta Ads;Banheiro em 15 dias;Ativada;39;8;2
+2026-10-05;Meta Ads;Reforma de apartamento;Ativada;56;13;1
+2026-10-05;Meta Ads;Banheiro em 15 dias;Ativada;38;9;2
+2026-10-06;Meta Ads;Reforma de apartamento;Ativada;54;10;2
+2026-10-06;Meta Ads;Banheiro em 15 dias;Ativada;36;8;1
+2026-10-07;Meta Ads;Reforma de apartamento;Ativada;47;13;2
+2026-10-07;Meta Ads;Banheiro em 15 dias;Ativada;32;10;1
+2026-10-08;Meta Ads;Reforma de apartamento;Ativada;68;13;2
+2026-10-08;Meta Ads;Banheiro em 15 dias;Ativada;46;9;1
+2026-10-09;Meta Ads;Reforma de apartamento;Ativada;43;10;1
+2026-10-09;Meta Ads;Banheiro em 15 dias;Ativada;30;8;2
+2026-10-10;Meta Ads;Reforma de apartamento;Ativada;52;15;1
+2026-10-10;Meta Ads;Banheiro em 15 dias;Ativada;35;11;2
+2026-10-11;Meta Ads;Reforma de apartamento;Ativada;52;15;2
+2026-10-11;Meta Ads;Banheiro em 15 dias;Ativada;36;10;1
+2026-10-12;Meta Ads;Reforma de apartamento;Ativada;60;15;2
+2026-10-12;Meta Ads;Banheiro em 15 dias;Ativada;41;10;1
+2026-10-13;Meta Ads;Reforma de apartamento;Ativada;69;15;2
+2026-10-13;Meta Ads;Banheiro em 15 dias;Ativada;47;10;1
+2026-10-14;Meta Ads;Reforma de apartamento;Ativada;56;15;1
+2026-10-14;Meta Ads;Banheiro em 15 dias;Ativada;38;10;2
+2026-10-15;Meta Ads;Reforma de apartamento;Ativada;46;14;1
+2026-10-15;Meta Ads;Banheiro em 15 dias;Ativada;32;10;2
+2026-10-16;Meta Ads;Reforma de apartamento;Ativada;53;12;2
+2026-10-16;Meta Ads;Banheiro em 15 dias;Ativada;36;8;1
+2026-10-17;Meta Ads;Reforma de apartamento;Ativada;49;9;2
+2026-10-17;Meta Ads;Banheiro em 15 dias;Ativada;34;7;1
+2026-10-18;Meta Ads;Reforma de apartamento;Ativada;52;12;2
+2026-10-18;Meta Ads;Banheiro em 15 dias;Ativada;35;8;1
+2026-10-19;Meta Ads;Reforma de apartamento;Ativada;54;9;1
+2026-10-19;Meta Ads;Banheiro em 15 dias;Ativada;37;7;2
+2026-10-20;Meta Ads;Reforma de apartamento;Ativada;51;10;1
+2026-10-20;Meta Ads;Banheiro em 15 dias;Ativada;35;7;2
+2026-10-21;Meta Ads;Reforma de apartamento;Ativada;57;13;2
+2026-10-21;Meta Ads;Banheiro em 15 dias;Ativada;38;9;1
+2026-10-22;Meta Ads;Reforma de apartamento;Ativada;60;12;2
+2026-10-22;Meta Ads;Banheiro em 15 dias;Ativada;40;8;1
+2026-10-23;Meta Ads;Reforma de apartamento;Ativada;48;14;2
+2026-10-23;Meta Ads;Banheiro em 15 dias;Ativada;33;10;1
+2026-10-24;Meta Ads;Reforma de apartamento;Ativada;67;13;1
+2026-10-24;Meta Ads;Banheiro em 15 dias;Ativada;46;9;2
+2026-10-25;Meta Ads;Reforma de apartamento;Ativada;55;13;1
+2026-10-25;Meta Ads;Banheiro em 15 dias;Ativada;37;10;2
+2026-10-26;Meta Ads;Reforma de apartamento;Ativada;67;10;2
+2026-10-26;Meta Ads;Banheiro em 15 dias;Ativada;45;8;1
+2026-10-27;Meta Ads;Reforma de apartamento;Ativada;60;15;2
+2026-10-27;Meta Ads;Banheiro em 15 dias;Ativada;40;10;1
+2026-10-28;Meta Ads;Reforma de apartamento;Ativada;60;11;2
+2026-10-28;Meta Ads;Banheiro em 15 dias;Ativada;41;8;1
+2026-10-29;Meta Ads;Reforma de apartamento;Ativada;56;13;1
+2026-10-29;Meta Ads;Banheiro em 15 dias;Ativada;38;9;2
+2026-10-30;Meta Ads;Reforma de apartamento;Ativada;57;15;1
+2026-10-30;Meta Ads;Banheiro em 15 dias;Ativada;38;10;2
+2026-10-31;Meta Ads;Reforma de apartamento;Ativada;61;10;2
+2026-10-31;Meta Ads;Banheiro em 15 dias;Ativada;41;8;0
+2026-10-01;Google Ads;Busca · reforma;Ativada;61;10;1
+2026-10-01;Google Ads;Busca · orçamento;Ativada;41;7;0
+2026-10-02;Google Ads;Busca · reforma;Ativada;55;9;1
+2026-10-02;Google Ads;Busca · orçamento;Ativada;37;7;0
+2026-10-03;Google Ads;Busca · reforma;Ativada;42;10;0
+2026-10-03;Google Ads;Busca · orçamento;Ativada;29;7;0
+2026-10-04;Google Ads;Busca · reforma;Ativada;44;8;0
+2026-10-04;Google Ads;Busca · orçamento;Ativada;30;6;1
+2026-10-05;Google Ads;Busca · reforma;Ativada;67;10;0
+2026-10-05;Google Ads;Busca · orçamento;Ativada;46;8;1
+2026-10-06;Google Ads;Busca · reforma;Ativada;46;7;0
+2026-10-06;Google Ads;Busca · orçamento;Ativada;31;5;0
+2026-10-07;Google Ads;Busca · reforma;Ativada;61;9;1
+2026-10-07;Google Ads;Busca · orçamento;Ativada;41;6;0
+2026-10-08;Google Ads;Busca · reforma;Ativada;66;9;0
+2026-10-08;Google Ads;Busca · orçamento;Ativada;45;7;0
+2026-10-09;Google Ads;Busca · reforma;Ativada;42;7;0
+2026-10-09;Google Ads;Busca · orçamento;Ativada;29;6;1
+2026-10-10;Google Ads;Busca · reforma;Ativada;66;10;0
+2026-10-10;Google Ads;Busca · orçamento;Ativada;44;7;1
+2026-10-11;Google Ads;Busca · reforma;Ativada;65;7;0
+2026-10-11;Google Ads;Busca · orçamento;Ativada;44;6;0
+2026-10-12;Google Ads;Busca · reforma;Ativada;69;7;1
+2026-10-12;Google Ads;Busca · orçamento;Ativada;46;6;0
+2026-10-13;Google Ads;Busca · reforma;Ativada;68;10;0
+2026-10-13;Google Ads;Busca · orçamento;Ativada;46;8;0
+2026-10-14;Google Ads;Busca · reforma;Ativada;63;9;0
+2026-10-14;Google Ads;Busca · orçamento;Ativada;43;7;1
+2026-10-15;Google Ads;Busca · reforma;Ativada;54;7;0
+2026-10-15;Google Ads;Busca · orçamento;Ativada;36;6;1
+2026-10-16;Google Ads;Busca · reforma;Ativada;49;10;0
+2026-10-16;Google Ads;Busca · orçamento;Ativada;33;7;0
+2026-10-17;Google Ads;Busca · reforma;Ativada;62;10;1
+2026-10-17;Google Ads;Busca · orçamento;Ativada;42;8;0
+2026-10-18;Google Ads;Busca · reforma;Ativada;66;10;1
+2026-10-18;Google Ads;Busca · orçamento;Ativada;45;8;0
+2026-10-19;Google Ads;Busca · reforma;Ativada;52;11;0
+2026-10-19;Google Ads;Busca · orçamento;Ativada;36;8;0
+2026-10-20;Google Ads;Busca · reforma;Ativada;48;10;0
+2026-10-20;Google Ads;Busca · orçamento;Ativada;33;7;1
+2026-10-21;Google Ads;Busca · reforma;Ativada;54;12;0
+2026-10-21;Google Ads;Busca · orçamento;Ativada;36;9;0
+2026-10-22;Google Ads;Busca · reforma;Ativada;66;6;1
+2026-10-22;Google Ads;Busca · orçamento;Ativada;44;5;0
+2026-10-23;Google Ads;Busca · reforma;Ativada;57;10;1
+2026-10-23;Google Ads;Busca · orçamento;Ativada;38;7;0
+2026-10-24;Google Ads;Busca · reforma;Ativada;52;9;0
+2026-10-24;Google Ads;Busca · orçamento;Ativada;35;7;0
+2026-10-25;Google Ads;Busca · reforma;Ativada;58;10;0
+2026-10-25;Google Ads;Busca · orçamento;Ativada;40;8;1
+2026-10-26;Google Ads;Busca · reforma;Ativada;61;10;0
+2026-10-26;Google Ads;Busca · orçamento;Ativada;42;8;0
+2026-10-27;Google Ads;Busca · reforma;Ativada;51;7;1
+2026-10-27;Google Ads;Busca · orçamento;Ativada;34;5;0
+2026-10-28;Google Ads;Busca · reforma;Ativada;62;7;1
+2026-10-28;Google Ads;Busca · orçamento;Ativada;42;5;0
+2026-10-29;Google Ads;Busca · reforma;Ativada;54;7;0
+2026-10-29;Google Ads;Busca · orçamento;Ativada;36;5;0
+2026-10-30;Google Ads;Busca · reforma;Ativada;47;7;0
+2026-10-30;Google Ads;Busca · orçamento;Ativada;32;6;1
+2026-10-31;Google Ads;Busca · reforma;Ativada;51;7;0
+2026-10-31;Google Ads;Busca · orçamento;Ativada;35;6;0
+2026-11-01;Meta Ads;Reforma de apartamento;Ativada;52;17;3
+2026-11-01;Meta Ads;Banheiro em 15 dias;Ativada;35;12;1
+2026-11-02;Meta Ads;Reforma de apartamento;Ativada;70;12;2
+2026-11-02;Meta Ads;Banheiro em 15 dias;Ativada;47;9;1
+2026-11-03;Meta Ads;Reforma de apartamento;Ativada;75;13;2
+2026-11-03;Meta Ads;Banheiro em 15 dias;Ativada;50;9;1
+2026-11-04;Meta Ads;Reforma de apartamento;Ativada;50;17;1
+2026-11-04;Meta Ads;Banheiro em 15 dias;Ativada;34;12;3
+2026-11-05;Meta Ads;Reforma de apartamento;Ativada;73;16;1
+2026-11-05;Meta Ads;Banheiro em 15 dias;Ativada;50;11;2
+2026-11-06;Meta Ads;Reforma de apartamento;Ativada;61;12;2
+2026-11-06;Meta Ads;Banheiro em 15 dias;Ativada;41;9;1
+2026-11-07;Meta Ads;Reforma de apartamento;Ativada;49;10;3
+2026-11-07;Meta Ads;Banheiro em 15 dias;Ativada;33;8;1
+2026-11-08;Meta Ads;Reforma de apartamento;Ativada;51;12;2
+2026-11-08;Meta Ads;Banheiro em 15 dias;Ativada;35;8;1
+2026-11-09;Meta Ads;Reforma de apartamento;Ativada;63;15;1
+2026-11-09;Meta Ads;Banheiro em 15 dias;Ativada;43;11;2
+2026-11-10;Meta Ads;Reforma de apartamento;Ativada;50;15;1
+2026-11-10;Meta Ads;Banheiro em 15 dias;Ativada;34;10;3
+2026-11-11;Meta Ads;Reforma de apartamento;Ativada;48;15;2
+2026-11-11;Meta Ads;Banheiro em 15 dias;Ativada;33;10;1
+2026-11-12;Meta Ads;Reforma de apartamento;Ativada;54;16;2
+2026-11-12;Meta Ads;Banheiro em 15 dias;Ativada;36;12;1
+2026-11-13;Meta Ads;Reforma de apartamento;Ativada;66;15;3
+2026-11-13;Meta Ads;Banheiro em 15 dias;Ativada;44;10;1
+2026-11-14;Meta Ads;Reforma de apartamento;Ativada;62;10;1
+2026-11-14;Meta Ads;Banheiro em 15 dias;Ativada;42;8;2
+2026-11-15;Meta Ads;Reforma de apartamento;Ativada;61;11;1
+2026-11-15;Meta Ads;Banheiro em 15 dias;Ativada;41;8;2
+2026-11-16;Meta Ads;Reforma de apartamento;Ativada;75;15;3
+2026-11-16;Meta Ads;Banheiro em 15 dias;Ativada;51;10;1
+2026-11-17;Meta Ads;Reforma de apartamento;Ativada;48;10;2
+2026-11-17;Meta Ads;Banheiro em 15 dias;Ativada;32;7;1
+2026-11-18;Meta Ads;Reforma de apartamento;Ativada;59;16;2
+2026-11-18;Meta Ads;Banheiro em 15 dias;Ativada;40;11;1
+2026-11-19;Meta Ads;Reforma de apartamento;Ativada;55;15;1
+2026-11-19;Meta Ads;Banheiro em 15 dias;Ativada;38;10;3
+2026-11-20;Meta Ads;Reforma de apartamento;Ativada;46;13;1
+2026-11-20;Meta Ads;Banheiro em 15 dias;Ativada;32;10;2
+2026-11-21;Meta Ads;Reforma de apartamento;Ativada;45;15;2
+2026-11-21;Meta Ads;Banheiro em 15 dias;Ativada;31;10;1
+2026-11-22;Meta Ads;Reforma de apartamento;Ativada;59;13;3
+2026-11-22;Meta Ads;Banheiro em 15 dias;Ativada;40;9;1
+2026-11-23;Meta Ads;Reforma de apartamento;Ativada;48;12;2
+2026-11-23;Meta Ads;Banheiro em 15 dias;Ativada;32;9;1
+2026-11-24;Meta Ads;Reforma de apartamento;Ativada;52;15;1
+2026-11-24;Meta Ads;Banheiro em 15 dias;Ativada;36;11;2
+2026-11-25;Meta Ads;Reforma de apartamento;Ativada;74;13;1
+2026-11-25;Meta Ads;Banheiro em 15 dias;Ativada;50;10;3
+2026-11-26;Meta Ads;Reforma de apartamento;Ativada;69;15;2
+2026-11-26;Meta Ads;Banheiro em 15 dias;Ativada;47;11;1
+2026-11-27;Meta Ads;Reforma de apartamento;Ativada;69;12;2
+2026-11-27;Meta Ads;Banheiro em 15 dias;Ativada;47;9;1
+2026-11-28;Meta Ads;Reforma de apartamento;Ativada;58;15;3
+2026-11-28;Meta Ads;Banheiro em 15 dias;Ativada;40;10;1
+2026-11-29;Meta Ads;Reforma de apartamento;Ativada;71;12;1
+2026-11-29;Meta Ads;Banheiro em 15 dias;Ativada;48;9;2
+2026-11-30;Meta Ads;Reforma de apartamento;Ativada;75;12;1
+2026-11-30;Meta Ads;Banheiro em 15 dias;Ativada;50;8;2
+2026-11-01;Google Ads;Busca · reforma;Ativada;65;9;1
+2026-11-01;Google Ads;Busca · orçamento;Ativada;44;7;0
+2026-11-02;Google Ads;Busca · reforma;Ativada;72;12;1
+2026-11-02;Google Ads;Busca · orçamento;Ativada;49;8;0
+2026-11-03;Google Ads;Busca · reforma;Ativada;49;11;0
+2026-11-03;Google Ads;Busca · orçamento;Ativada;34;8;0
+2026-11-04;Google Ads;Busca · reforma;Ativada;51;10;0
+2026-11-04;Google Ads;Busca · orçamento;Ativada;35;8;1
+2026-11-05;Google Ads;Busca · reforma;Ativada;73;12;0
+2026-11-05;Google Ads;Busca · orçamento;Ativada;49;8;1
+2026-11-06;Google Ads;Busca · reforma;Ativada;66;12;0
+2026-11-06;Google Ads;Busca · orçamento;Ativada;44;9;0
+2026-11-07;Google Ads;Busca · reforma;Ativada;50;8;1
+2026-11-07;Google Ads;Busca · orçamento;Ativada;34;6;0
+2026-11-08;Google Ads;Busca · reforma;Ativada;49;10;1
+2026-11-08;Google Ads;Busca · orçamento;Ativada;33;8;0
+2026-11-09;Google Ads;Busca · reforma;Ativada;63;8;0
+2026-11-09;Google Ads;Busca · orçamento;Ativada;43;6;0
+2026-11-10;Google Ads;Busca · reforma;Ativada;45;7;0
+2026-11-10;Google Ads;Busca · orçamento;Ativada;31;6;1
+2026-11-11;Google Ads;Busca · reforma;Ativada;69;12;1
+2026-11-11;Google Ads;Busca · orçamento;Ativada;46;8;0
+2026-11-12;Google Ads;Busca · reforma;Ativada;62;12;0
+2026-11-12;Google Ads;Busca · orçamento;Ativada;42;9;0
+2026-11-13;Google Ads;Busca · reforma;Ativada;67;7;1
+2026-11-13;Google Ads;Busca · orçamento;Ativada;46;6;0
+2026-11-14;Google Ads;Busca · reforma;Ativada;48;7;0
+2026-11-14;Google Ads;Busca · orçamento;Ativada;33;6;1
+2026-11-15;Google Ads;Busca · reforma;Ativada;54;9;0
+2026-11-15;Google Ads;Busca · orçamento;Ativada;37;7;0
+2026-11-16;Google Ads;Busca · reforma;Ativada;67;12;1
+2026-11-16;Google Ads;Busca · orçamento;Ativada;45;9;0
+2026-11-17;Google Ads;Busca · reforma;Ativada;73;12;1
+2026-11-17;Google Ads;Busca · orçamento;Ativada;50;8;0
+2026-11-18;Google Ads;Busca · reforma;Ativada;61;12;0
+2026-11-18;Google Ads;Busca · orçamento;Ativada;41;8;0
+2026-11-19;Google Ads;Busca · reforma;Ativada;63;10;0
+2026-11-19;Google Ads;Busca · orçamento;Ativada;43;8;1
+2026-11-20;Google Ads;Busca · reforma;Ativada;69;8;0
+2026-11-20;Google Ads;Busca · orçamento;Ativada;46;6;1
+2026-11-21;Google Ads;Busca · reforma;Ativada;66;7;0
+2026-11-21;Google Ads;Busca · orçamento;Ativada;45;6;0
+2026-11-22;Google Ads;Busca · reforma;Ativada;67;11;1
+2026-11-22;Google Ads;Busca · orçamento;Ativada;45;8;0
+2026-11-23;Google Ads;Busca · reforma;Ativada;63;10;1
+2026-11-23;Google Ads;Busca · orçamento;Ativada;42;7;0
+2026-11-24;Google Ads;Busca · reforma;Ativada;48;8;0
+2026-11-24;Google Ads;Busca · orçamento;Ativada;33;6;0
+2026-11-25;Google Ads;Busca · reforma;Ativada;48;10;0
+2026-11-25;Google Ads;Busca · orçamento;Ativada;32;7;1
+2026-11-26;Google Ads;Busca · reforma;Ativada;63;9;1
+2026-11-26;Google Ads;Busca · orçamento;Ativada;42;7;0
+2026-11-27;Google Ads;Busca · reforma;Ativada;51;8;0
+2026-11-27;Google Ads;Busca · orçamento;Ativada;35;6;0
+2026-11-28;Google Ads;Busca · reforma;Ativada;63;7;1
+2026-11-28;Google Ads;Busca · orçamento;Ativada;43;6;0
+2026-11-29;Google Ads;Busca · reforma;Ativada;52;9;0
+2026-11-29;Google Ads;Busca · orçamento;Ativada;35;6;1
+2026-11-30;Google Ads;Busca · reforma;Ativada;51;7;0
+2026-11-30;Google Ads;Busca · orçamento;Ativada;35;6;0
+2026-12-01;Meta Ads;Reforma de apartamento;Ativada;51;16;3
+2026-12-01;Meta Ads;Banheiro em 15 dias;Ativada;34;11;1
+2026-12-02;Meta Ads;Reforma de apartamento;Ativada;71;11;2
+2026-12-02;Meta Ads;Banheiro em 15 dias;Ativada;48;8;1
+2026-12-03;Meta Ads;Reforma de apartamento;Ativada;68;12;3
+2026-12-03;Meta Ads;Banheiro em 15 dias;Ativada;46;9;1
+2026-12-04;Meta Ads;Reforma de apartamento;Ativada;62;11;1
+2026-12-04;Meta Ads;Banheiro em 15 dias;Ativada;42;8;2
+2026-12-05;Meta Ads;Reforma de apartamento;Ativada;66;12;1
+2026-12-05;Meta Ads;Banheiro em 15 dias;Ativada;44;8;2
+2026-12-06;Meta Ads;Reforma de apartamento;Ativada;60;16;3
+2026-12-06;Meta Ads;Banheiro em 15 dias;Ativada;41;11;1
+2026-12-07;Meta Ads;Reforma de apartamento;Ativada;63;15;2
+2026-12-07;Meta Ads;Banheiro em 15 dias;Ativada;43;11;1
+2026-12-08;Meta Ads;Reforma de apartamento;Ativada;51;13;3
+2026-12-08;Meta Ads;Banheiro em 15 dias;Ativada;35;10;1
+2026-12-09;Meta Ads;Reforma de apartamento;Ativada;49;12;1
+2026-12-09;Meta Ads;Banheiro em 15 dias;Ativada;34;9;2
+2026-12-10;Meta Ads;Reforma de apartamento;Ativada;51;15;1
+2026-12-10;Meta Ads;Banheiro em 15 dias;Ativada;34;10;2
+2026-12-11;Meta Ads;Reforma de apartamento;Ativada;59;15;3
+2026-12-11;Meta Ads;Banheiro em 15 dias;Ativada;40;11;1
+2026-12-12;Meta Ads;Reforma de apartamento;Ativada;58;15;2
+2026-12-12;Meta Ads;Banheiro em 15 dias;Ativada;40;10;1
+2026-12-13;Meta Ads;Reforma de apartamento;Ativada;54;14;3
+2026-12-13;Meta Ads;Banheiro em 15 dias;Ativada;36;10;1
+2026-12-14;Meta Ads;Reforma de apartamento;Ativada;68;16;1
+2026-12-14;Meta Ads;Banheiro em 15 dias;Ativada;46;12;2
+2026-12-15;Meta Ads;Reforma de apartamento;Ativada;52;15;1
+2026-12-15;Meta Ads;Banheiro em 15 dias;Ativada;35;10;2
+2026-12-16;Meta Ads;Reforma de apartamento;Ativada;49;11;3
+2026-12-16;Meta Ads;Banheiro em 15 dias;Ativada;33;8;1
+2026-12-17;Meta Ads;Reforma de apartamento;Ativada;48;14;2
+2026-12-17;Meta Ads;Banheiro em 15 dias;Ativada;32;10;1
+2026-12-18;Meta Ads;Reforma de apartamento;Ativada;75;12;3
+2026-12-18;Meta Ads;Banheiro em 15 dias;Ativada;51;8;1
+2026-12-19;Meta Ads;Reforma de apartamento;Ativada;76;16;1
+2026-12-19;Meta Ads;Banheiro em 15 dias;Ativada;51;11;2
+2026-12-20;Meta Ads;Reforma de apartamento;Ativada;49;12;1
+2026-12-20;Meta Ads;Banheiro em 15 dias;Ativada;34;9;2
+2026-12-21;Meta Ads;Reforma de apartamento;Ativada;73;15;3
+2026-12-21;Meta Ads;Banheiro em 15 dias;Ativada;49;10;1
+2026-12-22;Meta Ads;Reforma de apartamento;Ativada;58;13;2
+2026-12-22;Meta Ads;Banheiro em 15 dias;Ativada;39;10;1
+2026-12-23;Meta Ads;Reforma de apartamento;Ativada;61;15;0
+2026-12-23;Meta Ads;Banheiro em 15 dias;Ativada;41;10;0
+2026-12-01;Google Ads;Busca · reforma;Ativada;65;9;1
+2026-12-01;Google Ads;Busca · orçamento;Ativada;44;6;0
+2026-12-02;Google Ads;Busca · reforma;Ativada;48;8;1
+2026-12-02;Google Ads;Busca · orçamento;Ativada;32;6;0
+2026-12-03;Google Ads;Busca · reforma;Ativada;58;9;0
+2026-12-03;Google Ads;Busca · orçamento;Ativada;40;6;0
+2026-12-04;Google Ads;Busca · reforma;Ativada;55;10;0
+2026-12-04;Google Ads;Busca · orçamento;Ativada;38;7;1
+2026-12-05;Google Ads;Busca · reforma;Ativada;53;9;0
+2026-12-05;Google Ads;Busca · orçamento;Ativada;36;7;0
+2026-12-06;Google Ads;Busca · reforma;Ativada;57;7;1
+2026-12-06;Google Ads;Busca · orçamento;Ativada;39;6;0
+2026-12-07;Google Ads;Busca · reforma;Ativada;63;11;0
+2026-12-07;Google Ads;Busca · orçamento;Ativada;43;8;0
+2026-12-08;Google Ads;Busca · reforma;Ativada;58;9;1
+2026-12-08;Google Ads;Busca · orçamento;Ativada;39;7;0
+2026-12-09;Google Ads;Busca · reforma;Ativada;53;9;0
+2026-12-09;Google Ads;Busca · orçamento;Ativada;36;7;0
+2026-12-10;Google Ads;Busca · reforma;Ativada;57;7;0
+2026-12-10;Google Ads;Busca · orçamento;Ativada;38;6;1
+2026-12-11;Google Ads;Busca · reforma;Ativada;49;12;1
+2026-12-11;Google Ads;Busca · orçamento;Ativada;33;8;0
+2026-12-12;Google Ads;Busca · reforma;Ativada;61;9;0
+2026-12-12;Google Ads;Busca · orçamento;Ativada;42;6;0
+2026-12-13;Google Ads;Busca · reforma;Ativada;64;9;1
+2026-12-13;Google Ads;Busca · orçamento;Ativada;43;6;0
+2026-12-14;Google Ads;Busca · reforma;Ativada;51;9;0
+2026-12-14;Google Ads;Busca · orçamento;Ativada;34;6;0
+2026-12-15;Google Ads;Busca · reforma;Ativada;50;9;0
+2026-12-15;Google Ads;Busca · orçamento;Ativada;34;6;1
+2026-12-16;Google Ads;Busca · reforma;Ativada;59;10;0
+2026-12-16;Google Ads;Busca · orçamento;Ativada;40;7;0
+2026-12-17;Google Ads;Busca · reforma;Ativada;57;9;1
+2026-12-17;Google Ads;Busca · orçamento;Ativada;39;6;0
+2026-12-18;Google Ads;Busca · reforma;Ativada;68;10;0
+2026-12-18;Google Ads;Busca · orçamento;Ativada;46;8;0
+2026-12-19;Google Ads;Busca · reforma;Ativada;58;10;0
+2026-12-19;Google Ads;Busca · orçamento;Ativada;39;8;1
+2026-12-20;Google Ads;Busca · reforma;Ativada;51;11;0
+2026-12-20;Google Ads;Busca · orçamento;Ativada;34;8;0
+2026-12-21;Google Ads;Busca · reforma;Ativada;59;12;1
+2026-12-21;Google Ads;Busca · orçamento;Ativada;40;8;0
+2026-12-22;Google Ads;Busca · reforma;Ativada;58;10;2
+2026-12-22;Google Ads;Busca · orçamento;Ativada;39;7;0
+2026-12-23;Google Ads;Busca · reforma;Ativada;60;13;0
+2026-12-23;Google Ads;Busca · orçamento;Ativada;40;9;0
