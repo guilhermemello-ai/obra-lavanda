@@ -1,0 +1,372 @@
+﻿contato;chegou_em;origem;campanha;etapa;data_da_reuniao;motivo_da_perda;anotacao;ultima_resposta_da_empresa
+Contato 001;2026-09-24;Meta Ads;Reforma de apartamento;Reunião;2026-09-28;;;2026-09-29
+Contato 002;2026-09-24;Meta Ads;Reforma de apartamento;Perdido;;Fora do perfil;queria só trocar uma torneira;2026-09-26
+Contato 003;2026-09-24;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-09-27
+Contato 004;2026-09-24;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-09-28
+Contato 023;2026-09-24;Google Ads;Busca · reforma;Cliente;2026-09-28;;;2026-10-03
+Contato 005;2026-09-25;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-09-30
+Contato 006;2026-09-25;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-01
+Contato 007;2026-09-25;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-09-26
+Contato 024;2026-09-25;Google Ads;Busca · reforma;Perdido;;Preço;achou caro;2026-10-01
+Contato 008;2026-09-26;Meta Ads;Reforma de apartamento;Perdido;;Fora do perfil;mora fora da região;2026-09-28
+Contato 009;2026-09-26;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-09-29
+Contato 010;2026-09-26;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-09-30
+Contato 025;2026-09-26;Google Ads;Busca · reforma;Perdido;;Preço;fechou com mais barato;2026-09-27
+Contato 011;2026-09-27;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-02
+Contato 012;2026-09-27;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-03
+Contato 013;2026-09-27;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-09-28
+Contato 014;2026-09-28;Meta Ads;Reforma de apartamento;Perdido;;Fora do perfil;procurava emprego;2026-09-30
+Contato 015;2026-09-28;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-01
+Contato 016;2026-09-28;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-02
+Contato 026;2026-09-28;Google Ads;Busca · orçamento;Sem avanço;;;;2026-09-30
+Contato 017;2026-09-29;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-04
+Contato 018;2026-09-29;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-05
+Contato 019;2026-09-29;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-09-30
+Contato 027;2026-09-29;Google Ads;Busca · reforma;Perdido;;Preço;queria parcelar em mais vezes;2026-10-02
+Contato 353;2026-09-29;;;Sem avanço;;;;2026-10-04
+Contato 020;2026-09-30;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-02
+Contato 021;2026-09-30;Meta Ads;Reforma de apartamento;Perdido;;Fora do perfil;queria comprar material;2026-10-03
+Contato 022;2026-09-30;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-04
+Contato 028;2026-10-01;Meta Ads;Reforma de apartamento;Cliente;2026-10-05;;;2026-10-09
+Contato 029;2026-10-01;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-06
+Contato 030;2026-10-01;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-07
+Contato 120;2026-10-01;Google Ads;Busca · reforma;Cliente;2026-10-05;;;2026-10-11
+Contato 031;2026-10-02;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-03
+Contato 032;2026-10-02;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-04
+Contato 033;2026-10-02;Meta Ads;Banheiro em 15 dias;Perdido;;Fora do perfil;imóvel alugado, sem autorização;2026-10-05
+Contato 121;2026-10-02;Google Ads;Busca · reforma;Sem avanço;;;;2026-10-03
+Contato 354;2026-10-02;;;Sem avanço;;;;2026-10-08
+Contato 034;2026-10-03;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-07
+Contato 035;2026-10-03;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-08
+Contato 036;2026-10-03;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-09
+Contato 037;2026-10-04;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-05
+Contato 038;2026-10-04;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-06
+Contato 039;2026-10-04;Meta Ads;Banheiro em 15 dias;Perdido;;Fora do perfil;queria só trocar uma torneira;2026-10-07
+Contato 122;2026-10-04;Google Ads;Busca · orçamento;Perdido;;Preço;achou caro;2026-10-06
+Contato 040;2026-10-05;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-09
+Contato 041;2026-10-05;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-10
+Contato 042;2026-10-05;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-11
+Contato 123;2026-10-05;Google Ads;Busca · orçamento;Proposta;2026-10-09;;;2026-12-20
+Contato 355;2026-10-05;;;Sem avanço;;;;2026-10-06
+Contato 043;2026-10-06;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-07
+Contato 044;2026-10-06;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-08
+Contato 045;2026-10-06;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-09
+Contato 046;2026-10-07;Meta Ads;Reforma de apartamento;Perdido;;Fora do perfil;mora fora da região;2026-10-11
+Contato 047;2026-10-07;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-12
+Contato 048;2026-10-07;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-13
+Contato 124;2026-10-07;Google Ads;Busca · reforma;Sem avanço;;;;2026-10-11
+Contato 049;2026-10-08;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-09
+Contato 050;2026-10-08;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-10
+Contato 051;2026-10-08;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-11
+Contato 356;2026-10-08;;;Sem avanço;;;;2026-10-10
+Contato 052;2026-10-09;Meta Ads;Reforma de apartamento;Perdido;;Fora do perfil;procurava emprego;2026-10-13
+Contato 053;2026-10-09;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-14
+Contato 054;2026-10-09;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-15
+Contato 125;2026-10-09;Google Ads;Busca · orçamento;Perdido;;Preço;fechou com mais barato;2026-10-14
+Contato 055;2026-10-10;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-11
+Contato 056;2026-10-10;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-12
+Contato 057;2026-10-10;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-13
+Contato 126;2026-10-10;Google Ads;Busca · orçamento;Reunião;2026-10-14;;;2026-10-20
+Contato 058;2026-10-11;Meta Ads;Reforma de apartamento;Proposta;2026-10-15;;;2026-12-21
+Contato 059;2026-10-11;Meta Ads;Reforma de apartamento;Perdido;;Fora do perfil;queria comprar material;2026-10-16
+Contato 060;2026-10-11;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-17
+Contato 357;2026-10-11;;;Sem avanço;;;;2026-10-14
+Contato 061;2026-10-12;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-13
+Contato 062;2026-10-12;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-14
+Contato 063;2026-10-12;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-15
+Contato 127;2026-10-12;Google Ads;Busca · reforma;Sem avanço;;;;2026-10-13
+Contato 064;2026-10-13;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-17
+Contato 065;2026-10-13;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-18
+Contato 066;2026-10-13;Meta Ads;Banheiro em 15 dias;Perdido;;Fora do perfil;imóvel alugado, sem autorização;2026-10-19
+Contato 067;2026-10-14;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-15
+Contato 068;2026-10-14;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-16
+Contato 069;2026-10-14;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-17
+Contato 128;2026-10-14;Google Ads;Busca · orçamento;Perdido;;Preço;queria parcelar em mais vezes;2026-10-16
+Contato 358;2026-10-14;;;Sem avanço;;;;2026-10-18
+Contato 070;2026-10-15;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-19
+Contato 071;2026-10-15;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-20
+Contato 072;2026-10-15;Meta Ads;Banheiro em 15 dias;Perdido;;Fora do perfil;queria só trocar uma torneira;2026-10-21
+Contato 129;2026-10-15;Google Ads;Busca · orçamento;Proposta;2026-10-19;;;2026-12-22
+Contato 073;2026-10-16;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-17
+Contato 074;2026-10-16;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-18
+Contato 075;2026-10-16;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-19
+Contato 076;2026-10-17;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-21
+Contato 077;2026-10-17;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-22
+Contato 078;2026-10-17;Meta Ads;Banheiro em 15 dias;Perdido;;Fora do perfil;mora fora da região;2026-10-23
+Contato 130;2026-10-17;Google Ads;Busca · reforma;Perdido;;Preço;achou caro;2026-10-21
+Contato 359;2026-10-17;;;Sem avanço;;;;2026-10-22
+Contato 079;2026-10-18;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-19
+Contato 080;2026-10-18;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-20
+Contato 081;2026-10-18;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-21
+Contato 131;2026-10-18;Google Ads;Busca · reforma;Sem avanço;;;;2026-10-23
+Contato 082;2026-10-19;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-23
+Contato 083;2026-10-19;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-24
+Contato 084;2026-10-19;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-25
+Contato 085;2026-10-20;Meta Ads;Reforma de apartamento;Perdido;;Fora do perfil;procurava emprego;2026-10-21
+Contato 086;2026-10-20;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-22
+Contato 087;2026-10-20;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-23
+Contato 132;2026-10-20;Google Ads;Busca · orçamento;Reunião;2026-10-24;;;2026-12-19
+Contato 360;2026-10-20;;;Sem avanço;;;;2026-10-26
+Contato 088;2026-10-21;Meta Ads;Reforma de apartamento;Reunião;2026-10-25;;;2026-12-19
+Contato 089;2026-10-21;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-26
+Contato 090;2026-10-21;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-27
+Contato 091;2026-10-22;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-23
+Contato 092;2026-10-22;Meta Ads;Reforma de apartamento;Perdido;;Fora do perfil;queria comprar material;2026-10-24
+Contato 093;2026-10-22;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-25
+Contato 133;2026-10-22;Google Ads;Busca · reforma;Perdido;;Preço;fechou com mais barato;2026-10-23
+Contato 094;2026-10-23;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-27
+Contato 095;2026-10-23;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-28
+Contato 096;2026-10-23;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-29
+Contato 134;2026-10-23;Google Ads;Busca · reforma;Sem avanço;;;;2026-10-25
+Contato 361;2026-10-23;;;Sem avanço;;;;2026-10-24
+Contato 097;2026-10-24;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-25
+Contato 098;2026-10-24;Meta Ads;Banheiro em 15 dias;Perdido;;Fora do perfil;imóvel alugado, sem autorização;2026-10-26
+Contato 099;2026-10-24;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-27
+Contato 100;2026-10-25;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-29
+Contato 101;2026-10-25;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-30
+Contato 102;2026-10-25;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-10-31
+Contato 135;2026-10-25;Google Ads;Busca · orçamento;Perdido;;Preço;queria parcelar em mais vezes;2026-10-28
+Contato 103;2026-10-26;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-27
+Contato 104;2026-10-26;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-28
+Contato 105;2026-10-26;Meta Ads;Banheiro em 15 dias;Perdido;;Fora do perfil;queria só trocar uma torneira;2026-10-29
+Contato 362;2026-10-26;;;Sem avanço;;;;2026-10-28
+Contato 106;2026-10-27;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-31
+Contato 107;2026-10-27;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-01
+Contato 108;2026-10-27;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-02
+Contato 136;2026-10-27;Google Ads;Busca · reforma;Sem avanço;;;;2026-10-31
+Contato 109;2026-10-28;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-29
+Contato 110;2026-10-28;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-30
+Contato 111;2026-10-28;Meta Ads;Banheiro em 15 dias;Perdido;;Fora do perfil;mora fora da região;2026-10-31
+Contato 137;2026-10-28;Google Ads;Busca · reforma;Perdido;;Preço;achou caro;2026-11-02
+Contato 112;2026-10-29;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-02
+Contato 113;2026-10-29;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-03
+Contato 114;2026-10-29;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-04
+Contato 363;2026-10-29;;;Sem avanço;;;;2026-11-01
+Contato 115;2026-10-30;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-10-31
+Contato 116;2026-10-30;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-01
+Contato 117;2026-10-30;Meta Ads;Banheiro em 15 dias;Perdido;;Fora do perfil;procurava emprego;2026-11-02
+Contato 138;2026-10-30;Google Ads;Busca · orçamento;Sem avanço;;;;2026-11-05
+Contato 118;2026-10-31;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-04
+Contato 119;2026-10-31;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-05
+Contato 139;2026-11-01;Meta Ads;Reforma de apartamento;Reunião;2026-11-05;;;2026-12-20
+Contato 140;2026-11-01;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-03
+Contato 141;2026-11-01;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-04
+Contato 142;2026-11-01;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-05
+Contato 239;2026-11-01;Google Ads;Busca · reforma;Cliente;2026-11-05;;;2026-11-10
+Contato 364;2026-11-01;;;Sem avanço;;;;2026-11-05
+Contato 143;2026-11-02;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-07
+Contato 144;2026-11-02;Meta Ads;Reforma de apartamento;Perdido;;Fora do perfil;queria comprar material;2026-11-08
+Contato 145;2026-11-02;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-03
+Contato 240;2026-11-02;Google Ads;Busca · reforma;Perdido;;Preço;fechou com mais barato;2026-11-08
+Contato 146;2026-11-03;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-05
+Contato 147;2026-11-03;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-06
+Contato 148;2026-11-03;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-07
+Contato 149;2026-11-04;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-09
+Contato 150;2026-11-04;Meta Ads;Banheiro em 15 dias;Perdido;;Fora do perfil;imóvel alugado, sem autorização;2026-11-10
+Contato 151;2026-11-04;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-05
+Contato 152;2026-11-04;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-06
+Contato 241;2026-11-04;Google Ads;Busca · orçamento;Perdido;;Fora do perfil;queria só pintura;2026-11-05
+Contato 365;2026-11-04;;;Sem avanço;;;;2026-11-09
+Contato 153;2026-11-05;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-08
+Contato 154;2026-11-05;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-09
+Contato 155;2026-11-05;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-10
+Contato 242;2026-11-05;Google Ads;Busca · orçamento;Cliente;2026-11-09;;;2026-11-11
+Contato 156;2026-11-06;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-12
+Contato 157;2026-11-06;Meta Ads;Reforma de apartamento;Perdido;;Fora do perfil;queria só trocar uma torneira;2026-11-07
+Contato 158;2026-11-06;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-08
+Contato 159;2026-11-07;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-10
+Contato 160;2026-11-07;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-11
+Contato 161;2026-11-07;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-12
+Contato 162;2026-11-07;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-13
+Contato 243;2026-11-07;Google Ads;Busca · reforma;Sem avanço;;;;2026-11-10
+Contato 366;2026-11-07;;;Sem avanço;;;;2026-11-13
+Contato 163;2026-11-08;Meta Ads;Reforma de apartamento;Perdido;;Fora do perfil;mora fora da região;2026-11-09
+Contato 164;2026-11-08;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-10
+Contato 165;2026-11-08;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-11
+Contato 244;2026-11-08;Google Ads;Busca · reforma;Perdido;;Fora do perfil;queria só pintura;2026-11-12
+Contato 166;2026-11-09;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-13
+Contato 167;2026-11-09;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-14
+Contato 168;2026-11-09;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-15
+Contato 169;2026-11-10;Meta Ads;Reforma de apartamento;Perdido;;Fora do perfil;procurava emprego;2026-11-11
+Contato 170;2026-11-10;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-12
+Contato 171;2026-11-10;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-13
+Contato 172;2026-11-10;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-14
+Contato 245;2026-11-10;Google Ads;Busca · orçamento;Reunião;2026-11-14;;;2026-12-22
+Contato 367;2026-11-10;;;Sem avanço;;;;2026-11-11
+Contato 173;2026-11-11;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-16
+Contato 174;2026-11-11;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-17
+Contato 175;2026-11-11;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-12
+Contato 246;2026-11-11;Google Ads;Busca · reforma;Sem avanço;;;;2026-11-17
+Contato 176;2026-11-12;Meta Ads;Reforma de apartamento;Perdido;;Fora do perfil;queria comprar material;2026-11-14
+Contato 177;2026-11-12;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-15
+Contato 178;2026-11-12;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-16
+Contato 179;2026-11-13;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-18
+Contato 180;2026-11-13;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-19
+Contato 181;2026-11-13;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-14
+Contato 182;2026-11-13;Meta Ads;Banheiro em 15 dias;Perdido;;Fora do perfil;imóvel alugado, sem autorização;2026-11-15
+Contato 247;2026-11-13;Google Ads;Busca · reforma;Perdido;;Fora do perfil;queria só pintura;2026-11-14
+Contato 368;2026-11-13;;;Sem avanço;;;;2026-11-15
+Contato 183;2026-11-14;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-17
+Contato 184;2026-11-14;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-18
+Contato 185;2026-11-14;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-19
+Contato 248;2026-11-14;Google Ads;Busca · orçamento;Proposta;2026-11-18;;;2026-12-19
+Contato 186;2026-11-15;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-21
+Contato 187;2026-11-15;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-16
+Contato 188;2026-11-15;Meta Ads;Banheiro em 15 dias;Perdido;;Fora do perfil;queria só trocar uma torneira;2026-11-17
+Contato 189;2026-11-16;Meta Ads;Reforma de apartamento;Proposta;2026-11-20;;;2026-12-22
+Contato 190;2026-11-16;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-20
+Contato 191;2026-11-16;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-21
+Contato 192;2026-11-16;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-22
+Contato 249;2026-11-16;Google Ads;Busca · reforma;Sem avanço;;;;2026-11-19
+Contato 369;2026-11-16;;;Sem avanço;;;;2026-11-19
+Contato 193;2026-11-17;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-18
+Contato 194;2026-11-17;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-19
+Contato 195;2026-11-17;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-20
+Contato 250;2026-11-17;Google Ads;Busca · reforma;Perdido;;Fora do perfil;queria só pintura;2026-11-21
+Contato 196;2026-11-18;Meta Ads;Reforma de apartamento;Perdido;;Fora do perfil;mora fora da região;2026-11-22
+Contato 197;2026-11-18;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-23
+Contato 198;2026-11-18;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-24
+Contato 199;2026-11-19;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-20
+Contato 200;2026-11-19;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-21
+Contato 201;2026-11-19;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-22
+Contato 202;2026-11-19;Meta Ads;Banheiro em 15 dias;Perdido;;Fora do perfil;procurava emprego;2026-11-23
+Contato 251;2026-11-19;Google Ads;Busca · orçamento;Reunião;2026-11-23;;;2026-11-28
+Contato 370;2026-11-19;;;Sem avanço;;;;2026-11-23
+Contato 203;2026-11-20;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-25
+Contato 204;2026-11-20;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-26
+Contato 205;2026-11-20;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-21
+Contato 252;2026-11-20;Google Ads;Busca · orçamento;Sem avanço;;;;2026-11-26
+Contato 206;2026-11-21;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-23
+Contato 207;2026-11-21;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-24
+Contato 208;2026-11-21;Meta Ads;Banheiro em 15 dias;Perdido;;Preço;achou caro;2026-11-25
+Contato 209;2026-11-22;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-27
+Contato 210;2026-11-22;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-28
+Contato 211;2026-11-22;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-23
+Contato 212;2026-11-22;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-24
+Contato 253;2026-11-22;Google Ads;Busca · reforma;Perdido;;Prazo;precisava em 2 semanas;2026-11-23
+Contato 371;2026-11-22;;;Sem avanço;;;;2026-11-27
+Contato 213;2026-11-23;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-26
+Contato 214;2026-11-23;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-27
+Contato 215;2026-11-23;Meta Ads;Banheiro em 15 dias;Perdido;;Preço;achou caro;2026-11-28
+Contato 254;2026-11-23;Google Ads;Busca · reforma;Proposta;2026-11-27;;;2026-12-21
+Contato 216;2026-11-24;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-30
+Contato 217;2026-11-24;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-25
+Contato 218;2026-11-24;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-26
+Contato 219;2026-11-25;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-28
+Contato 220;2026-11-25;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-29
+Contato 221;2026-11-25;Meta Ads;Banheiro em 15 dias;Perdido;;Preço;achou caro;2026-11-30
+Contato 222;2026-11-25;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-12-01
+Contato 255;2026-11-25;Google Ads;Busca · orçamento;Perdido;;Prazo;precisava em 2 semanas;2026-11-28
+Contato 372;2026-11-25;;;Sem avanço;;;;2026-12-01
+Contato 223;2026-11-26;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-27
+Contato 224;2026-11-26;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-28
+Contato 225;2026-11-26;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-29
+Contato 256;2026-11-26;Google Ads;Busca · reforma;Sem avanço;;;;2026-11-30
+Contato 226;2026-11-27;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-12-01
+Contato 227;2026-11-27;Meta Ads;Reforma de apartamento;Perdido;;Preço;achou caro;2026-12-02
+Contato 228;2026-11-27;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-12-03
+Contato 229;2026-11-28;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-29
+Contato 230;2026-11-28;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-11-30
+Contato 231;2026-11-28;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-12-01
+Contato 232;2026-11-28;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-12-02
+Contato 257;2026-11-28;Google Ads;Busca · reforma;Perdido;;;;2026-12-03
+Contato 373;2026-11-28;;;Sem avanço;;;;2026-11-29
+Contato 233;2026-11-29;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-12-04
+Contato 234;2026-11-29;Meta Ads;Banheiro em 15 dias;Perdido;;Preço;achou caro;2026-12-05
+Contato 235;2026-11-29;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-11-30
+Contato 258;2026-11-29;Google Ads;Busca · orçamento;Sem avanço;;;;2026-12-05
+Contato 236;2026-11-30;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-12-02
+Contato 237;2026-11-30;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-12-03
+Contato 238;2026-11-30;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-12-04
+Contato 259;2026-12-01;Meta Ads;Reforma de apartamento;Reunião;2026-12-05;;;2026-12-20
+Contato 260;2026-12-01;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-12-03
+Contato 261;2026-12-01;Meta Ads;Reforma de apartamento;Perdido;;Parou de responder;;2026-12-04
+Contato 262;2026-12-01;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-12-05
+Contato 337;2026-12-01;Google Ads;Busca · reforma;Cliente;2026-12-05;;;2026-12-06
+Contato 374;2026-12-01;;;Sem avanço;;;;2026-12-03
+Contato 263;2026-12-02;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-12-07
+Contato 264;2026-12-02;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-12-08
+Contato 265;2026-12-02;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-12-03
+Contato 338;2026-12-02;Google Ads;Busca · reforma;Perdido;;;;2026-12-04
+Contato 266;2026-12-03;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-12-05
+Contato 267;2026-12-03;Meta Ads;Reforma de apartamento;Perdido;;Parou de responder;;2026-12-06
+Contato 268;2026-12-03;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-12-07
+Contato 269;2026-12-03;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-12-08
+Contato 270;2026-12-04;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-12-10
+Contato 271;2026-12-04;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-12-05
+Contato 272;2026-12-04;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-12-06
+Contato 339;2026-12-04;Google Ads;Busca · orçamento;Proposta;2026-12-08;;;2026-12-20
+Contato 375;2026-12-04;;;Sem avanço;;;;2026-12-07
+Contato 273;2026-12-05;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-12-08
+Contato 274;2026-12-05;Meta Ads;Banheiro em 15 dias;Perdido;;Parou de responder;;2026-12-09
+Contato 275;2026-12-05;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-12-10
+Contato 276;2026-12-06;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-12-12
+Contato 277;2026-12-06;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-12-07
+Contato 278;2026-12-06;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-12-08
+Contato 279;2026-12-06;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-12-09
+Contato 340;2026-12-06;Google Ads;Busca · reforma;Sem avanço;;;;2026-12-10
+Contato 280;2026-12-07;Meta Ads;Reforma de apartamento;Perdido;;Parou de responder;;2026-12-11
+Contato 281;2026-12-07;Meta Ads;Reforma de apartamento;Sem avanço;;;;2026-12-12
+Contato 282;2026-12-07;Meta Ads;Banheiro em 15 dias;Sem avanço;;;;2026-12-13
+Contato 376;2026-12-07;;;Sem avanço;;;;2026-12-11
+Contato 283;2026-12-08;Meta Ads;Reforma de apartamento;Em conversa;;;;2026-12-22
+Contato 284;2026-12-08;Meta Ads;Reforma de apartamento;Em conversa;;;;2026-12-22
+Contato 285;2026-12-08;Meta Ads;Reforma de apartamento;Em conversa;;;;2026-12-22
+Contato 286;2026-12-08;Meta Ads;Banheiro em 15 dias;Perdido;;;;2026-12-12
+Contato 341;2026-12-08;Google Ads;Busca · reforma;Reunião;2026-12-12;;;2026-12-17
+Contato 287;2026-12-09;Meta Ads;Reforma de apartamento;Em conversa;;;;2026-12-22
+Contato 288;2026-12-09;Meta Ads;Banheiro em 15 dias;Em conversa;;;;2026-12-22
+Contato 289;2026-12-09;Meta Ads;Banheiro em 15 dias;Em conversa;;;;2026-12-22
+Contato 290;2026-12-10;Meta Ads;Reforma de apartamento;Em conversa;;;;2026-12-22
+Contato 291;2026-12-10;Meta Ads;Banheiro em 15 dias;Em conversa;;;;2026-12-22
+Contato 292;2026-12-10;Meta Ads;Banheiro em 15 dias;Em conversa;;;;2026-12-22
+Contato 342;2026-12-10;Google Ads;Busca · orçamento;Perdido;;;;2026-12-16
+Contato 293;2026-12-11;Meta Ads;Reforma de apartamento;Perdido;;;;2026-12-16
+Contato 294;2026-12-11;Meta Ads;Reforma de apartamento;Em conversa;;;;2026-12-22
+Contato 295;2026-12-11;Meta Ads;Reforma de apartamento;Em conversa;;;;2026-12-22
+Contato 296;2026-12-11;Meta Ads;Banheiro em 15 dias;Em conversa;;;;2026-12-22
+Contato 343;2026-12-11;Google Ads;Busca · reforma;Proposta;2026-12-15;;;2026-12-20
+Contato 297;2026-12-12;Meta Ads;Reforma de apartamento;Em conversa;;;;2026-12-22
+Contato 298;2026-12-12;Meta Ads;Reforma de apartamento;Proposta;2026-12-16;;;2026-12-21
+Contato 299;2026-12-12;Meta Ads;Banheiro em 15 dias;Em conversa;;;;2026-12-22
+Contato 300;2026-12-13;Meta Ads;Reforma de apartamento;Perdido;;;;2026-12-19
+Contato 301;2026-12-13;Meta Ads;Reforma de apartamento;Em conversa;;;;2026-12-22
+Contato 302;2026-12-13;Meta Ads;Reforma de apartamento;Em conversa;;;;2026-12-22
+Contato 303;2026-12-13;Meta Ads;Banheiro em 15 dias;Em conversa;;;;2026-12-22
+Contato 344;2026-12-13;Google Ads;Busca · reforma;Em conversa;;;;2026-12-22
+Contato 304;2026-12-14;Meta Ads;Reforma de apartamento;Em conversa;;;;2026-12-22
+Contato 305;2026-12-14;Meta Ads;Banheiro em 15 dias;Em conversa;;;;2026-12-22
+Contato 306;2026-12-14;Meta Ads;Banheiro em 15 dias;Em conversa;;;;2026-12-22
+Contato 307;2026-12-15;Meta Ads;Reforma de apartamento;Em conversa;;;;2026-12-22
+Contato 308;2026-12-15;Meta Ads;Banheiro em 15 dias;Em conversa;;;;2026-12-22
+Contato 309;2026-12-15;Meta Ads;Banheiro em 15 dias;Em conversa;;;;2026-12-22
+Contato 345;2026-12-15;Google Ads;Busca · orçamento;Em conversa;;;;2026-12-22
+Contato 310;2026-12-16;Meta Ads;Reforma de apartamento;Em conversa;;;;2026-12-22
+Contato 311;2026-12-16;Meta Ads;Reforma de apartamento;Em conversa;;;;2026-12-22
+Contato 312;2026-12-16;Meta Ads;Reforma de apartamento;Em conversa;;;;2026-12-22
+Contato 313;2026-12-16;Meta Ads;Banheiro em 15 dias;Em conversa;;;;2026-12-22
+Contato 314;2026-12-17;Meta Ads;Reforma de apartamento;Em conversa;;;;2026-12-22
+Contato 315;2026-12-17;Meta Ads;Reforma de apartamento;Em conversa;;;;2026-12-22
+Contato 316;2026-12-17;Meta Ads;Banheiro em 15 dias;Em conversa;;;;2026-12-22
+Contato 346;2026-12-17;Google Ads;Busca · reforma;Em conversa;;;;2026-12-22
+Contato 317;2026-12-18;Meta Ads;Reforma de apartamento;Em conversa;;;;2026-12-22
+Contato 318;2026-12-18;Meta Ads;Reforma de apartamento;Em conversa;;;;2026-12-22
+Contato 319;2026-12-18;Meta Ads;Reforma de apartamento;Em conversa;;;;2026-12-22
+Contato 320;2026-12-18;Meta Ads;Banheiro em 15 dias;Em conversa;;;;2026-12-22
+Contato 321;2026-12-19;Meta Ads;Reforma de apartamento;Em conversa;;;;2026-12-22
+Contato 322;2026-12-19;Meta Ads;Banheiro em 15 dias;Em conversa;;;;2026-12-22
+Contato 323;2026-12-19;Meta Ads;Banheiro em 15 dias;Em conversa;;;;2026-12-22
+Contato 347;2026-12-19;Google Ads;Busca · orçamento;Em conversa;;;;2026-12-22
+Contato 324;2026-12-20;Meta Ads;Reforma de apartamento;Novo;;;;
+Contato 325;2026-12-20;Meta Ads;Banheiro em 15 dias;Novo;;;;
+Contato 326;2026-12-20;Meta Ads;Banheiro em 15 dias;Novo;;;;
+Contato 327;2026-12-21;Meta Ads;Reforma de apartamento;Em conversa;;;;2026-12-22
+Contato 328;2026-12-21;Meta Ads;Reforma de apartamento;Em conversa;;;;2026-12-22
+Contato 329;2026-12-21;Meta Ads;Reforma de apartamento;Em conversa;;;;2026-12-22
+Contato 330;2026-12-21;Meta Ads;Banheiro em 15 dias;Em conversa;;;;2026-12-22
+Contato 348;2026-12-21;Google Ads;Busca · reforma;Em conversa;;;;2026-12-22
+Contato 331;2026-12-22;Meta Ads;Reforma de apartamento;Em conversa;;;;2026-12-22
+Contato 332;2026-12-22;Meta Ads;Reforma de apartamento;Em conversa;;;;2026-12-22
+Contato 333;2026-12-22;Meta Ads;Banheiro em 15 dias;Em conversa;;;;2026-12-22
+Contato 349;2026-12-22;Google Ads;Busca · reforma;Em conversa;;;;2026-12-22
+Contato 350;2026-12-22;Google Ads;Busca · reforma;Em conversa;;;;2026-12-22
